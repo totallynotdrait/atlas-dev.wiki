@@ -17,21 +17,39 @@ There are a lot of stop codes that are implemented in Atlas, so yeah this are al
 | STOP CODE| HEX VECTOR VALUE  |
 | :---------------- | :------: |
 | PAGE_FAULT        |   0xE    |
-| DOUBLE_FAULT      |   True   |
+| DOUBLE_FAULT      |   0x8|
 | TRIPLE_FAULT      |  ??   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
-| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  0xD   |
+| DIVISION_ERROR|  0x0   |
+| DEBUG|  0x1   |
+| BREAKPOINT|  0x3   |
+| OVERFLOW|  0x4   |
+| BOUND_RANGE_EXCEEDED|  0x5   |
+| INVALID_OPCODE|  0x6   |
+| DEVICE_NOT_AVAILABLE|  0x7   |
+| INVALID_TSS|  0xA   |
+| SEGMENT_NOT_PRESENT|  0xB   |
+| STACK-SEGMENT_FAULT|  0xC   |
+| x87_FLOATING-POINT_EXCEPTION|  0x10   |
+| ALIGNMENT_CHECK|  0x11   |
+| MACHINE_CHECK|  0x12   |
+| SIMD_FLOATING-POINT_EXCEPTION|  0x13   |
+| VIRTUALIZATION_EXCEPTION|  0x14   |
+| CONTROL_PROTECTION_EXCEPTION|  0x15   |
+| HYPERVISOR_INJECTION_EXCEPTION|  0x1C   |
+| VMM_COMMUNICATION:EXCEPTION|  0x1D   |
+| SECURITY_EXCEPTION|  0x1E|
+
+## ERROR CODE
+
+There aren't any real usage on errors codes, the only thing that might be true that each error code is assosiciated with the interrupt.
+
+
+## DIVISION_ERROR
+
+This error is actually strange. Instead of making a black hole in your system, when there is a division by zero it might be panic to INVALID_OPCODE, panic to another fault or do nothing.
+
+
+# The Green HALT! KERNEL PANIC
+
+It rarelly happens, to cause it you'll need to mess up the PrepareInterrupts function in `kataUtil.cpp`
