@@ -14,19 +14,24 @@ A Kernel Panic in Atlas happens when a instruction or a machine check (in some c
 
 There are a lot of stop codes that are implemented in Atlas, so yeah this are all of them (source from osdev fault handlers)
 
-| STOP CODE |
-| :----------------
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
+| STOP CODE| HEX VECTOR VALUE  |
+| :---------------- | :------: |
+| PAGE_FAULT        |   0xE    |
+| DOUBLE_FAULT      |   True   |
+| TRIPLE_FAULT      |  ??   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
+| GENERAL_PROTECTION_FAULT |  False   |
