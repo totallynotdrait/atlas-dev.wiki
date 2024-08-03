@@ -50,6 +50,11 @@ There aren't any real usage on errors codes, the only thing that might be true t
 This error is actually strange. Instead of making a black hole in your system, when there is a division by zero it might be panic to INVALID_OPCODE, panic to another fault or do nothing.
 
 
+## RSDP_NOT_VALID
+
+Usually happens after compiling Atlas, rebooting solves the issue.
+
+
 # The Green HALT! KERNEL PANIC
 
 It rarelly happens, to cause it you'll need to mess up the PrepareInterrupts function in `kataUtil.cpp`
