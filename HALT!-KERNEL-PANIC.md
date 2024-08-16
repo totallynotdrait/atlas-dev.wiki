@@ -47,7 +47,7 @@ There aren't any real usage on errors codes, the only thing that might be true t
 
 ## DIVISION_ERROR
 
-This error is actually strange. Instead of making a black hole in your system, when there is a division by zero it might be panic to INVALID_OPCODE, panic to another fault or do nothing.
+This error is actually strange. Instead of making a black hole in your system, when there is a division by zero it might be panic to INVALID_OPCODE, panic to a another fault or do nothing.
 
 
 ## RSDP_NOT_VALID
@@ -58,3 +58,10 @@ Usually happens after compiling Atlas, rebooting solves the issue.
 # The Green HALT! KERNEL PANIC
 
 It rarelly happens, to cause it you'll need to mess up the PrepareInterrupts function in `kataUtil.cpp`
+
+# The Red KERNEL PANIC
+
+Recently added, it's a new kernel panic screen that can be changed by setting `panic_screen` to 1 in panic.cpp
+
+![Screenshot 2024-08-16 163041](https://github.com/user-attachments/assets/a85c6fae-2602-4808-947e-1193edefbbe9)
+
