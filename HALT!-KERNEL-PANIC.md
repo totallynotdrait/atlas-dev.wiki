@@ -1,6 +1,6 @@
 # Definition
 
-A Kernel Panic in Atlas happens when a instruction or a machine check (in some cases) caused a irreversible damaged to the machine, so KAta as default will prompt a kernel panic screen with different technical information, particulary in the latest build it will display:
+A Kernel Panic in Atlas happens when a instruction or a machine check (in some cases) caused a irreversible damage to the machine, so KAta as default will prompt a kernel panic screen with different technical information and it repeatedly halts the CPU, particularly with the `panic_screen` variable set to 0 build it will display:
 
 - STOP CODE: Prompts the actual cause of the kernel panic
 - ERROR CODE: Prompts the error code
@@ -42,7 +42,7 @@ There are a lot of stop codes that are implemented in Atlas, so yeah this are al
 
 ## ERROR CODE
 
-There aren't any real usage on errors codes, the only thing that might be true that each error code is assosiciated with the interrupt.
+There aren't any real usage on errors codes, the only thing that might be true that each error code is associated with the interrupt.
 
 
 ## DIVISION_ERROR
@@ -57,7 +57,7 @@ Usually happens after compiling Atlas, rebooting solves the issue.
 
 # The Green HALT! KERNEL PANIC
 
-It rarelly happens, to cause it you'll need to mess up the PrepareInterrupts function in `kataUtil.cpp`
+To cause it you'll need to some how mess up the PrepareInterrupts function in `kataUtil.cpp`
 
 # The Red KERNEL PANIC
 
